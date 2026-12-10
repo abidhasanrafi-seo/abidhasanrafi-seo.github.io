@@ -433,11 +433,9 @@
       const r = avatar.getBoundingClientRect();
       const x = (e.clientX - r.left) / r.width - 0.5;
       const y = (e.clientY - r.top) / r.height - 0.5;
-      avatarImg.style.animationPlayState = "paused";
       avatarImg.style.transform = "translate3d(" + (x * -18) + "px," + (y * -18) + "px,0)";
     });
     avatar.addEventListener("mouseleave", () => {
-      avatarImg.style.animationPlayState = "";
       avatarImg.style.transform = "";
     });
   }
